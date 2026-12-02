@@ -49,8 +49,14 @@ export default function App() {
       <div className="app">
         <aside className="sidebar">
           <div className="logo">
-            <Radio size={24} />
-            <span>GeoFleet</span>
+            <div className="logo-mark">
+              <Radio size={20} aria-hidden="true" />
+            </div>
+            <div className="logo-copy">
+              <span className="logo-title">GeoFleet</span>
+              <span className="logo-subtitle">A toll system</span>
+              <span className="logo-credit">by <strong>Shubham Pandey</strong></span>
+            </div>
           </div>
           <nav className="nav">
             <NavLink to="/" end className={({ isActive }) => isActive ? 'nav-item active' : 'nav-item'}>
